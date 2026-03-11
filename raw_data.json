@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "Salon de Beleza DEIAN",
+    "category": "Centro de estética",
+    "address": "3H43+FQH, Av. Pedro J. Ameglio, Panamá, Provincia de Panamá",
+    "phone": "239-4562",
+    "website": "",
+    "hours": {
+      "miércoles": "9 a.m.–7 p.m."
+    },
+    "rating": "4.9",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Santos Ivan Garcia Meza\n4 opiniones",
+        "stars": "5",
+        "text": "Excelente atencion..."
+      },
+      {
+        "name": "Santos Ivan Garcia Meza\n4 opiniones",
+        "stars": "5",
+        "text": "Excelente atencion..."
+      },
+      {
+        "name": "mickey mouse\nLocal Guide · 24 opiniones · 1 foto",
+        "stars": "4",
+        "text": "Hasta el momento exelente atención y buenos precios, la damas atendieron muy bien a mi esposa, lo único malo es los pocos estacionamientos pero por lo demás excelente"
+      },
+      {
+        "name": "mickey mouse\nLocal Guide · 24 opiniones · 1 foto",
+        "stars": "4",
+        "text": "Hasta el momento exelente atención y buenos precios, la damas atendieron muy bien a mi esposa, lo único malo es los pocos estacionamientos pero por lo demás excelente"
+      },
+      {
+        "name": "Aracelly Osorio\nLocal Guide · 37 opiniones · 7 fotos",
+        "stars": "5",
+        "text": "Excelente la atención desde hace muchos años"
+      },
+      {
+        "name": "Aracelly Osorio\nLocal Guide · 37 opiniones · 7 fotos",
+        "stars": "5",
+        "text": "Excelente la atención desde hace muchos años"
+      }
+    ],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T00:57:42.134096"
+}
